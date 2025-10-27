@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Essential SEO Meta Tags -->
+<title>Vincent Aboubaka - Portfolio | Full Stack Developer</title>
+<meta name="description" content="Vincent Aboubaka - BCA Student & Full Stack Developer specializing in React, Node.js, and modern web technologies. View projects, skills, and achievements.">
+<meta name="keywords" content="Vincent Aboubaka, BCA Student, Full Stack Developer, Web Developer, Portfolio, React Developer, Node.js, JavaScript, Computer Applications">
+<meta name="author" content="Vincent Aboubaka">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph Meta Tags (for social media sharing) -->
+<meta property="og:title" content="Vincent Aboubaka - BCA Student Portfolio | Full Stack Developer">
+<meta property="og:description" content="BCA Student & Full Stack Developer specializing in React, Node.js, and modern web technologies. View my projects and skills.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vincent-aboubaka.netlify.app">
+<meta property="og:image" content="https://vincent-aboubaka.netlify.app/assets/og-image.jpg">
+<meta property="og:site_name" content="Vincent Aboubaka Portfolio">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card Meta Tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vincent Aboubaka - BCA Student Portfolio | Full Stack Developer">
+<meta name="twitter:description" content="BCA Student & Full Stack Developer specializing in React, Node.js, and modern web technologies.">
+<meta name="twitter:image" content="https://vincent-aboubaka.netlify.app/assets/og-image.jpg">
+<meta name="twitter:site" content="@vincentaboubaka">
+<meta name="twitter:creator" content="@vincentaboubaka">
+
+<!-- Additional Important Meta Tags -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="theme-color" content="#00FFC8">
+<meta name="msapplication-TileColor" content="#00FFC8">
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://vincent-aboubaka.netlify.app">
+
+<!-- Structured Data (JSON-LD) - CRITICAL for Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vincent Aboubaka",
+  "url": "https://vincent-aboubaka.netlify.app",
+  "image": "https://vincent-aboubaka.netlify.app/assets/vincent-aboubaka.jpg",
+  "description": "BCA Student and Full Stack Developer specializing in modern web technologies",
+  "jobTitle": "BCA Student & Full Stack Developer",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Your University Name"
+  },
+  "knowsAbout": ["JavaScript", "React", "Node.js", "Python", "Java", "HTML", "CSS", "MongoDB", "MySQL"],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "Bachelor of Computer Applications"
+  },
+  "sameAs": [
+    "https://github.com/vincentaboubaka",
+    "https://linkedin.com/in/vincentaboubaka",
+    "https://leetcode.com/vincentaboubaka"
+  ]
+}
+</script>
+
+<!-- Additional Schema for Portfolio -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Vincent Aboubaka Portfolio",
+  "url": "https://vincent-aboubaka.netlify.app",
+  "description": "Portfolio of Vincent Aboubaka - BCA Student and Full Stack Developer",
+  "author": {
+    "@type": "Person",
+    "name": "Vincent Aboubaka"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Vincent Aboubaka"
+  }
+}
+</script>
+
+<!-- Favicon and App Icons -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Typed.js for typewriter effect -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    
+    <!-- html2pdf for resume download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    
+    <style>
+        :root {
+            --primary: #00FFC8;
+            --accent: #FFD95A;
+            --darkBg: #0A0B1E;
+            --text: #F3F3F3;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0A0B1E 0%, #1A1B4B 50%, #0A0B1E 100%);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        
+        .holographic-border {
+            position: relative;
+            border-radius: 16px;
+            padding: 2px;
+            background: linear-gradient(45deg, #00FFC8, #FFD95A, #00FFC8);
+            background-size: 400% 400%;
+            animation: holographic 3s ease infinite;
+        }
+        
+        .holographic-border::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 16px;
+            padding: 2px;
+            background: linear-gradient(45deg, #00FFC8, #FFD95A, #00FFC8);
+            background-size: 400% 400%;
+            filter: blur(10px);
+            opacity: 0.7;
+            z-index: -1;
+            animation: holographic 3s ease infinite;
+        }
+        
+        @keyframes holographic {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .skill-bar {
+            height: 8px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            border-radius: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 1.5s ease-out;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary);
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 20px;
+            width: 2px;
+            height: calc(100% + 20px);
+            background: linear-gradient(to bottom, var(--primary), transparent);
+        }
+        
+        .timeline-item:last-child::after {
+            display: none;
+        }
+        
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 255, 200, 0.2);
+        }
+        
+        .profile-card {
+            perspective: 1000px;
+        }
+        
+        .profile-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        
+        .profile-card:hover .profile-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .profile-card-front, .profile-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .profile-card-back {
+            transform: rotateY(180deg);
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 255, 200, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 255, 200, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 255, 200, 0); }
+        }
+         
+        
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glassmorphism py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold font-mono text-white">MY-<span class="text-[#00FFC8]">Portfolio</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-[#00FFC8] transition-colors">About</a>
+                <a href="#skills" class="hover:text-[#00FFC8] transition-colors">Skills</a>
+                <a href="#achievements" class="hover:text-[#00FFC8] transition-colors">Achievements</a>
+                <a href="#projects" class="hover:text-[#00FFC8] transition-colors">Projects</a>
+                <a href="#internships" class="hover:text-[#00FFC8] transition-colors">Experience</a>
+                <a href="#contact" class="hover:text-[#00FFC8] transition-colors">Contact</a>
+            </div>
+            <button id="mobile-menu" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center pt-16 pb-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <div class="holographic-border max-w-2xl mx-auto">
+                <div class="bg-[#0A0B1E] rounded-xl p-8 md:p-12">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="relative">
+                            <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-[#00FFC8] pulse-animation">
+                                <img id="student-photo" src="" alt="Student Photo" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="text-center md:text-left flex-1">
+                            <h1 id="student-name" class="text-3xl md:text-4xl font-bold mb-2"></h1>
+                            <p id="student-course" class="text-lg text-[#00FFC8] mb-2"></p>
+                            <p id="student-university" class="text-gray-300 mb-4"></p>
+                            <div class="h-8">
+                                <span id="typed-text" class="text-[#FFD95A]"></span>
+                            </div>
+                            <div class="flex flex-wrap gap-4 mt-6 justify-center md:justify-start">
+                                <button id="download-resume" class="px-6 py-3 bg-[#00FFC8] text-[#0A0B1E] font-semibold rounded-lg hover:bg-[#00e6b3] transition-colors">
+                                    Download Resume
+                                </button>
+                                <a href="#projects" class="px-6 py-3 border border-[#00FFC8] text-[#00FFC8] font-semibold rounded-lg hover:bg-[#00FFC8] hover:text-[#0A0B1E] transition-colors">
+                                    View Projects
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Who I Am</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="glassmorphism rounded-xl p-8 scroll-reveal">
+                    <h3 class="text-2xl font-bold mb-4 text-[#00FFC8]">Academic Profile</h3>
+                    <p id="about-bio" class="mb-6 text-gray-300"></p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-300">Current Semester</span>
+                            <span id="current-semester" class="font-semibold text-[#FFD95A]"></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-300">University</span>
+                            <span id="university-name" class="font-semibold text-[#FFD95A]"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glassmorphism rounded-xl p-8 scroll-reveal">
+                    <h3 class="text-2xl font-bold mb-6 text-[#00FFC8]">Quick Stats</h3>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#00FFC8] mb-2" id="projects-count">0</div>
+                            <div class="text-gray-300">Projects Completed</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#00FFC8] mb-2" id="internships-count">0</div>
+                            <div class="text-gray-300">Internships</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#00FFC8] mb-2" id="languages-count">0</div>
+                            <div class="text-gray-300">Coding Languages</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-[#00FFC8] mb-2" id="achievements-count">0</div>
+                            <div class="text-gray-300">Achievements</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Skills will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Achievements -->
+    <section id="achievements" class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Academic Achievements</h2>
+            <div class="space-y-8">
+                <!-- Achievements will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Projects Showcase</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projects will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship / Experience Section -->
+    <section id="internships" class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Internship Experience</h2>
+            <div class="space-y-12">
+                <!-- Internships will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Coding Profiles -->
+    <section id="profiles" class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Coding Profiles</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <!-- Coding profiles will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Certificates</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Certificates will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 scroll-reveal">Get In Touch</h2>
+            <div class="glassmorphism rounded-xl p-8">
+                <p class="text-center text-xl mb-8 text-[#FFD95A]">Turning academic learning into real-world impact.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-[#00FFC8]">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-[#00FFC8] flex items-center justify-center mr-4">
+                                    <svg class="w-5 h-5 text-[#0A0B1E]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300">Email</p>
+                                    <p id="contact-email" class="font-semibold"></p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-[#00FFC8] flex items-center justify-center mr-4">
+                                    <svg class="w-5 h-5 text-[#0A0B1E]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300">LinkedIn</p>
+                                    <p id="contact-linkedin" class="font-semibold">linkedin.com/in/username</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-[#00FFC8] flex items-center justify-center mr-4">
+                                    <svg class="w-5 h-5 text-[#0A0B1E]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300">GitHub</p>
+                                    <p id="contact-github" class="font-semibold">github.com/username</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-[#00FFC8]">Send Message</h3>
+                        <form class="space-y-4" netlify name="contact" data-netlify="true">
+                            <input type="hidden" name="form-name" value="contact">
+                            <div>
+                                <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 bg-transparent border border-gray-600 rounded-lg focus:outline-none focus:border-[#00FFC8] transition-colors">
+                            </div>
+                            <div>
+                                <input type="email" name="email" placeholder="Your Email" required class="w-full px-4 py-3 bg-transparent border border-gray-600 rounded-lg focus:outline-none focus:border-[#00FFC8] transition-colors">
+                            </div>
+                            <div>
+                                <textarea name="message" placeholder="Your Message" rows="4" required class="w-full px-4 py-3 bg-transparent border border-gray-600 rounded-lg focus:outline-none focus:border-[#00FFC8] transition-colors"></textarea>
+                            </div>
+                            <button type="submit" class="w-full px-6 py-3 bg-[#00FFC8] text-[#0A0B1E] font-semibold rounded-lg hover:bg-[#00e6b3] transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-5xl text-center">
+            <div class="holographic-border max-w-md mx-auto mb-4">
+                <div class="bg-[#0A0B1E] rounded-lg py-2 px-4">
+                    <p class="text-sm">Designed & Developed by <span id="footer-name"></span> — BCA Portfolio 2025</p>
+                </div>
+            </div>
+            <p class="text-gray-400 text-sm">© 2025 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 hidden">
+        <div class="glassmorphism rounded-xl max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 id="modal-title" class="text-2xl font-bold text-[#00FFC8]"></h3>
+                    <button id="close-modal" class="text-gray-400 hover:text-white">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div id="modal-content" class="space-y-4">
+                    <!-- Modal content will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bca.js"></script>
+</body>
+</html>
